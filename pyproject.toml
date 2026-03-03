@@ -36,6 +36,6 @@ markers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/phoskins/nimble-crm-mcp"
-Repository = "https://github.com/phoskins/nimble-crm-mcp"
-Issues = "https://github.com/phoskins/nimble-crm-mcp/issues"
+Homepage = "https://github.com/cphoskins/nimble-crm-mcp"
+Repository = "https://github.com/cphoskins/nimble-crm-mcp"
+Issues = "https://github.com/cphoskins/nimble-crm-mcp/issues"

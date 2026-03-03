@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.phoskins/nimble-crm-mcp",
+  "name": "io.github.cphoskins/nimble-crm-mcp",
   "description": "MCP server for Nimble CRM — contacts, deals, notes, tasks, tags",
   "version": "0.1.0",
   "repository": {
-    "url": "https://github.com/phoskins/nimble-crm-mcp",
+    "url": "https://github.com/cphoskins/nimble-crm-mcp",
     "source": "github"
   },
   "packages": [

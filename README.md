@@ -1,4 +1,4 @@
-<!-- mcp-name: io.github.phoskins/nimble-crm-mcp -->
+<!-- mcp-name: io.github.cphoskins/nimble-crm-mcp -->
 
 # nimble-crm-mcp
 
@@ -13,7 +13,7 @@ pip install nimble-crm-mcp
 Or install from source:
 
 ```bash
-git clone https://github.com/phoskins/nimble-crm-mcp.git
+git clone https://github.com/cphoskins/nimble-crm-mcp.git
 cd nimble-crm-mcp
 pip install -e .
 ```
@@ -98,7 +98,7 @@ Add to your Claude Code MCP settings (`~/.claude/settings.json` or project `.cla
 
 ```bash
 # Clone and install
-git clone https://github.com/phoskins/nimble-crm-mcp.git
+git clone https://github.com/cphoskins/nimble-crm-mcp.git
 cd nimble-crm-mcp
 pip install -e .
 
