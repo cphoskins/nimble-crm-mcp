@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.phoskins/nimble-crm-mcp",
+  "description": "MCP server for Nimble CRM — contacts, deals, notes, tasks, tags",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/phoskins/nimble-crm-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registry_name": "pypi",
+      "name": "nimble-crm-mcp",
+      "version": "0.1.0",
+      "runtime": "python",
+      "environment_variables": [
+        {
+          "name": "NIMBLE_API_KEY",
+          "description": "Your Nimble CRM API key (from Settings > API Tokens)",
+          "required": true
+        }
+      ]
+    }
+  ]
+}
